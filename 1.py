@@ -1,2 +1,3 @@
-python("ni hao")
-python("你好")
+print("ni hao")
+print("你好")
+print(" tell his world")
